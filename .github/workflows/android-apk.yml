@@ -8,6 +8,7 @@ on:
       - 'app/**'
       - '*.gradle'
       - 'gradle.properties'
+      - 'README.md'
       - '.github/workflows/android-apk.yml'
 
 permissions:
