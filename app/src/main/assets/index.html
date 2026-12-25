@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <meta name="theme-color" content="#6745d7"><title>Ketapel Hero</title>
-<style>
+<style>header.brand{height:72px;min-height:72px;gap:8px}header.brand .brand-logo{height:62px;width:150px;object-fit:contain;flex:0 1 auto}header.brand #levelLabel{font-size:12px;white-space:nowrap}.app{height:calc(100dvh - 72px)}
 :root{--purple:#6745d7;--ink:#25233d}*{box-sizing:border-box}
 body{margin:0;background:#eef2ff;color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,sans-serif;overflow:hidden}
 header{height:58px;background:var(--purple);color:white;display:flex;align-items:center;justify-content:space-between;padding:0 14px;font-weight:900;letter-spacing:.3px}
@@ -19,7 +19,7 @@ button.primary{background:var(--purple);color:white}
 .panel button{margin:5px;min-width:120px}.hint{position:absolute;bottom:8px;left:10px;color:#43506c;background:#ffffffb8;padding:5px 8px;border-radius:9px;font-size:10px;pointer-events:none}
 </style></head>
 <body>
-<header><div>🎯 KETAPEL HERO <small> • PETUALANGAN</small></div><div id="levelLabel">LEVEL 1 / 1000</div></header>
+<header class="brand"><img class="brand-logo" src="game_logo.svg" alt="Ketapel Hero"><div id="levelLabel">LEVEL 1 / 1000</div></header>
 <main class="app">
 <div class="hud"><span>⭐ <b id="score">0</b></span><span>🎯 <b id="left">0</b> target</span><span>🪨 <b id="shots">0</b> tembakan</span><span>🏆 <b id="best">1</b></span></div>
 <div class="arena"><canvas id="game"></canvas><div class="toast" id="toast"></div>
